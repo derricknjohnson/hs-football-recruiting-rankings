@@ -1,5 +1,6 @@
 # HS Football Recruiting Rankings
 
-A web app that ranks and compares high school football players using measurables, production stats, and film grades - with a transparent score breakdown for every player.
-
-Built with Python (fastAPI), JavaScript, and SQL
+A high school football recruiting platform with **transparent player rankings**.
+Instead of a black-box star rating, every player's score breaks down into
+measurables, on-field production, and film grades — so you can see exactly
+*why* a player ranks where he does.
