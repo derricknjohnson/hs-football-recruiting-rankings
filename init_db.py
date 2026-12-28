@@ -1,6 +1,6 @@
 import sqlite3
 
-conn = sqlite3.connect("recruting.db")
+conn = sqlite3.connect("recruiting.db")
 conn.execute("PRAGMA foreign_keys = ON")
 
 with open("schema.sql") as f:
