@@ -1,10 +1,13 @@
 import sqlite3
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from rankings import rank_players
 
 app = FastAPI(title="HS Football Recruiting Rankings")
+app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
 def query_db(sql, params=()):
@@ -17,7 +20,7 @@ def query_db(sql, params=()):
 
 @app.get("/")
 def home():
-    return {"message": "HS Football Recruiting Rankings API is running"}
+    return FileResponse("static/index.html")
 
 
 @app.get("/api/rankings")

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HS Football Recruiting Rankings</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🏈 HS Football Recruiting Rankings</h1>
+    <p>Transparent scores: measurables (40%) + production (35%) + film (25%).
+       Every ranking shows its work.</p>
+  </header>
+
+  <section class="filters">
+    <label>
+      Position
+      <select id="position-filter">
+        <option value="">All positions</option>
+        <option>QB</option><option>RB</option><option>WR</option>
+        <option>LB</option><option>OL</option><option>DB</option>
+      </select>
+    </label>
+    <label>
+      Class
+      <select id="class-filter">
+        <option value="">All classes</option>
+        <option>2027</option><option>2028</option><option>2029</option>
+      </select>
+    </label>
+    <label>
+      Search
+      <input id="search-input" type="text" placeholder="Player name…" />
+    </label>
+  </section>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Player</th><th>Pos</th><th>Class</th>
+          <th>Overall</th><th>Measurables</th><th>Production</th>
+          <th>Film</th><th>Confidence</th>
+        </tr>
+      </thead>
+      <tbody id="rankings-body">
+        <tr><td colspan="9">Loading rankings…</td></tr>
+      </tbody>
+    </table>
+
+    <section id="profile" class="profile hidden"></section>
+  </main>
+
+  <footer>
+    <p>Sample data for demonstration. Scores are percentiles vs. players
+       at the same position.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
